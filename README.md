@@ -17,6 +17,8 @@
 
 ## Open Source
 
+- [langchain4j](https://github.com/langchain4j/langchain4j) ★13.5k · [#6769](https://github.com/langchain4j/langchain4j/pull/6769) merged
+  - TypeSafe 판정 응답의 요청 ID를 메타데이터로 꺼낼 수 있게 추가
 - [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) ★72k · [#690](https://github.com/ai-job-search-dev/ai-job-search/pull/690) merged
   - 비 UTF-8 채용공고가 깨진 채로 프롬프트 인젝션 검사를 통과하던 버그 수정
 
