@@ -11,15 +11,15 @@
 
 ## Activity
 
-- 영남대학교 멋쟁이사자처럼 14기 백엔드 운영진 (2026. 01. ~ )
+- 영남대학교 멋쟁이사자처럼 14기 백엔드 운영진 (2026. 01. ~ 2026. 12.)
 - 영남대학교 멋쟁이사자처럼 13기 백엔드 (2025. 03. ~ 2025. 12.)
 
 
 ## Open Source
 
-- [langchain4j](https://github.com/langchain4j/langchain4j) ★13.5k · [#6769](https://github.com/langchain4j/langchain4j/pull/6769) merged
+- [langchain4j](https://github.com/langchain4j/langchain4j) ★13.6k · [#6769](https://github.com/langchain4j/langchain4j/pull/6769) merged
   - TypeSafe 판정 응답의 요청 ID를 메타데이터로 꺼낼 수 있게 추가
-- [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) ★72k · [#690](https://github.com/ai-job-search-dev/ai-job-search/pull/690) merged
+- [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) ★77k · [#690](https://github.com/ai-job-search-dev/ai-job-search/pull/690) merged
   - 비 UTF-8 채용공고가 깨진 채로 프롬프트 인젝션 검사를 통과하던 버그 수정
 
 
